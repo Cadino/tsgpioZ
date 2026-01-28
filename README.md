@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GPIO Control – TS-7970 (i.MX6)
 
 Este projeto fornece uma **estrutura organizada, modular e funcional** para controlo de **GPIO** na placa **TS-7970 (i.MX6 Solo/Quad)**, incluindo:
@@ -158,3 +159,7 @@ Este projeto foi desenvolvido com foco em:
 - **uso real em sistemas embarcados**
 
 Contribuições, testes adicionais e melhorias são bem-vindos.
+=======
+# tsgpioZ
+GPIO control library and tools for TS-7970 (i.MX6)
+>>>>>>> 686d54b9abb4937d02162d4bec07f48d46cef210
